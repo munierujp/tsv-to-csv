@@ -2,11 +2,13 @@
   "name": "tsv-to-csv",
   "private": true,
   "scripts": {
+    "lint:lockfile": "lockfile-lint",
     "lint:secrets": "secretlint \"**/*\"",
     "start": "node index.js"
   },
   "devDependencies": {
     "iconv-lite": "^0.5.0",
+    "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0"
   }
 }
