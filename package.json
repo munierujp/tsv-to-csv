@@ -2,9 +2,11 @@
   "name": "tsv-to-csv",
   "private": true,
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "start": "node index.js"
   },
   "devDependencies": {
-    "iconv-lite": "^0.5.0"
+    "iconv-lite": "^0.5.0",
+    "secretlint": "14.1.0"
   }
 }
